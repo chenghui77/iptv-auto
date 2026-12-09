@@ -1,0 +1,31 @@
+name: 自动更新直播源
+
+on:
+  schedule:
+    - cron: '30 19 * * *'
+  workflow_dispatch:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 抓源 + 测速 + 生成列表
+        run: python auto_update.py
+        env:
+          OUTPUT_DIR: docs
+
+      - name: 提交结果
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: '自动更新: 直播源与配置'
+          file_pattern: 'docs/**'
