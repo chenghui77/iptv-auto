@@ -1,0 +1,10 @@
+# 直播源清单（一行一个，以 http 开头）
+# 失效了就删掉换新的，或者直接加一行自己的源。
+
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u
+https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+https://raw.githubusercontent.com/wwb521/live/main/tv.m3u
+https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt
+https://iptv-org.github.io/iptv/countries/cn.m3u
