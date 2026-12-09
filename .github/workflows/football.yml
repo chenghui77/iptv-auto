@@ -1,0 +1,45 @@
+name: 周末足球直播
+
+# 只在周五/周六/周日的 13:00-23:00（北京时间）每 20 分钟抓一次
+# UTC 时间 = 北京 - 8 小时，所以 UTC 05:00-15:00
+on:
+  schedule:
+    - cron: '*/20 5-15 * * 5,6,0'
+  workflow_dispatch:      # 也支持手动触发（平时想抓也能点）
+
+jobs:
+  football:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 缓存无头浏览器
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-chromium-linux-v1
+
+      - name: 安装 Playwright
+        run: |
+          pip install --quiet playwright
+          playwright install chromium
+          playwright install-deps chromium || true
+
+      - name: 抓取当前正在直播的比赛
+        run: python football_grab.py
+        env:
+          OUTPUT_DIR: docs
+
+      - name: 提交结果
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: '更新足球直播分组'
+          file_pattern: 'docs/football.txt docs/live.txt'
