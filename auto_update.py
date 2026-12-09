@@ -357,7 +357,8 @@ def write_lists(picked, outdir):
         tl.append(f"{g},#genre#")
         for name, urls in items.items():
             tl.append(f"{name},{'#'.join(urls)}")
-    open(os.path.join(outdir, "live.txt"), "w", encoding="utf-8", newline="\n").write(
+    # 基础频道单独存一份，足球脚本会基于它来合并
+    open(os.path.join(outdir, "live_base.txt"), "w", encoding="utf-8", newline="\n").write(
         "\n".join(tl) + "\n")
 
     # 报告
@@ -369,6 +370,27 @@ def write_lists(picked, outdir):
             res = f'{it["height"]}p' if it["height"] else "未知"
             f.write(f'{it["group"]:<3} {it["name"][:26]:<28} {res:>6} {it["url"][:90]}\n')
     return cnt
+
+
+def merge_live(outdir):
+    """live.txt = 基础频道(live_base.txt) + 足球分组(football.txt)"""
+    base_p = os.path.join(outdir, "live_base.txt")
+    fb_p = os.path.join(outdir, "football.txt")
+    out_p = os.path.join(outdir, "live.txt")
+    parts = []
+    if os.path.exists(base_p):
+        parts.append(open(base_p, encoding="utf-8").read().rstrip("\n"))
+    if os.path.exists(fb_p):
+        fb = open(fb_p, encoding="utf-8").read().strip()
+        rows = [l for l in fb.splitlines() if l.strip() and not l.startswith("#")
+                and not l.endswith(",#genre#")]
+        if rows:
+            parts.append(fb)
+            log(f"      合并足球分组：{len(rows)} 场")
+    if not parts:
+        return
+    open(out_p, "w", encoding="utf-8", newline="\n").write("\n".join(parts) + "\n")
+    log(f"      已生成 live.txt")
 
 
 def write_tvbox_config(outdir):
@@ -447,6 +469,7 @@ def main():
         return 1
 
     cnt = write_lists(picked, OUT)
+    merge_live(OUT)
     write_tvbox_config(OUT)
     fetch_runtime(OUT)
 
