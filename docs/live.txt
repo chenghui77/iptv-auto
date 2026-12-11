@@ -257,3 +257,6 @@ Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 Yichang Sanxia General Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+足球直播,#genre#
+阿德莱德联vs麦克阿瑟FC,https://hello.ooo0ooo.top/live/4590437.m3u8
+珀斯光荣vs墨尔本城,https://hello.ooo0ooo.top/live/4590421.m3u8
