@@ -258,12 +258,10 @@ Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u
 Yichang Sanxia General Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 足球直播,#genre#
-珀斯光荣vs墨尔本城,https://hello.ooo0ooo.top/live/4590421.m3u8#https://www.rtmpcdn.com/live/e8ba72f2-065a-401f-9c4d-55830969c487.m3u8
-浙江稠州金租vs福建金篮,https://hello.ooo0ooo.top/live/3958951.m3u8#https://www.rtmpcdn.com/live/5bbe256a-1daa-45f0-857e-d8f8e0d97ffa.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3958951_gqzm.m3u8?auth_key=1796993532-0-0-b258292e4017424a8530c343e43d824c
-浙江方兴渡vs北京控股,https://www.rtmpcdn.com/live/migu6.m3u8#https://www.rtmpcdn.com/live/cctv5p.m3u8#https://www.rtmpcdn.com/live/3ff6595a-45e2-4b42-b7ce-91e47c983261.m3u8#https://hello.ooo0ooo.top/live/3941154.m3u8
-山东高速vs上海久事,https://www.rtmpcdn.com/live/migu4.m3u8#https://www.rtmpcdn.com/live/efe50dea-8580-4dc9-9d30-9e38ddf53f03.m3u8#https://hello.ooo0ooo.top/live/3941152.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941152_gqzm.m3u8?auth_key=1796992849-0-0-3be59b2868875945bc394ed7e6912206
-宁波町渥vs江苏肯帝亚,https://www.rtmpcdn.com/live/migu2.m3u8#https://www.rtmpcdn.com/live/60f1ec12-a460-4e2e-8e32-1491822c2e12.m3u8#https://hello.ooo0ooo.top/live/3941150.m3u8
-四川丰谷vs深圳,https://www.rtmpcdn.com/live/migu5.m3u8#https://www.rtmpcdn.com/live/c330bbaa-1683-4227-99db-6a77141a8210.m3u8#https://hello.ooo0ooo.top/live/3941153.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941153_gqzm.m3u8?auth_key=1796992809-0-0-27c86dc6b4c698995a4731033b9a5f32
-广州vs青岛国信,https://www.rtmpcdn.com/live/migu3.m3u8#https://www.rtmpcdn.com/live/b18ee4fa-90ff-4e2a-bcbd-143f688e3eb1.m3u8#https://hello.ooo0ooo.top/live/3941151.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941151_gqzm.m3u8?auth_key=1796993866-0-0-416e27f553963aeb6f347b45d77a26e8
-南京头排苏酒vs山西汾酒,https://www.rtmpcdn.com/live/migu1.m3u8#https://www.rtmpcdn.com/live/5c9cd888-f050-407e-a3da-4485c914db43.m3u8#https://hello.ooo0ooo.top/live/3941149.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941149_gqzm.m3u8?auth_key=1796992738-0-0-f8706bf7f5cff7c3907c8c7a34c1604b
-广东东阳光vs新疆伊力特,https://www.rtmpcdn.com/live/migu7.m3u8#https://www.rtmpcdn.com/live/4783e8f2-5b3a-4680-bd6f-82702fbd8304.m3u8#https://hello.ooo0ooo.top/live/3941155.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941155_gqzm.m3u8?auth_key=1796993816-0-0-4f1a180a3c70a5e2645437ed9bca12a5
+浙江方兴渡vs北京控股,https://hello.ooo0ooo.top/live/3941154.m3u8
+山东高速vs上海久事,https://hello.ooo0ooo.top/live/3941152.m3u8
+宁波町渥vs江苏肯帝亚,https://hello.ooo0ooo.top/live/3941150.m3u8
+四川丰谷vs深圳,https://hello.ooo0ooo.top/live/3941153.m3u8
+广州vs青岛国信,https://hello.ooo0ooo.top/live/3941151.m3u8
+南京头排苏酒vs山西汾酒,https://hello.ooo0ooo.top/live/3941149.m3u8
+广东东阳光vs新疆伊力特,https://hello.ooo0ooo.top/live/3941155.m3u8
