@@ -262,3 +262,8 @@ Xinjiang TV 5,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playl
 Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
+足球直播,#genre#
+奥克兰FCvs悉尼FC,https://hello.ooo0ooo.top/live/4590422.m3u8
+大阪樱花vs町田泽维亚,https://www.rtmpcdn.com/live/f253379a-244b-4bfc-98d5-68be09c42167.m3u8
+光州市民vs首尔衣恋,https://www.rtmpcdn.com/live/becfdcde-1b7c-4822-96f3-9ec07db7c281.m3u8
+中央海岸水手vs布里斯班狮吼,https://www.rtmpcdn.com/live/1d670d03-2977-49c1-866e-ad73abbd28a6.m3u8#https://rrty-sound.hunbiad.cn/rrty/sd-1-4590439_gqzm.m3u8?auth_key=1797059300-0-0-0274bc719230d4082d55b905964dc029#https://rrty-sound.hunbiad.cn/rrty/sd-1-4590439_gqzm.m3u8?auth_key=1797060136-0-0-372ddf9003f38b336db35843154979d2
