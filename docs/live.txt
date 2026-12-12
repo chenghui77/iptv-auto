@@ -263,11 +263,17 @@ Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 足球直播,#genre#
-山西竹叶青酒vs山东赤水河酒,https://hello.ooo0ooo.top/live/3958953.m3u8
-合肥文旅vs上海浦发银行,https://hello.ooo0ooo.top/live/3958952.m3u8
-贵州三力vs广西金海,https://hello.ooo0ooo.top/live/3958954.m3u8
-厦门银行vs北京首钢园,https://hello.ooo0ooo.top/live/3958955.m3u8
-北京北汽vs天津先行者,https://hello.ooo0ooo.top/live/3941157.m3u8
-浙江稠州金租vs辽宁本钢,https://hello.ooo0ooo.top/live/3941158.m3u8
-吉林九台vs福建晋江,https://hello.ooo0ooo.top/live/3941156.m3u8
-女王公园巡游者vs沃特福德,https://hello.ooo0ooo.top/live/4563748.m3u8#https://www.rtmpcdn.com/live/eab9ccd1-ff87-4a4c-b48b-7b9d797261df.m3u8
+莱万特vs阿拉维斯,https://hello.ooo0ooo.top/live/4565668.m3u8
+卡利亚里vs威尼斯,https://www.rtmpcdn.com/live/b9e5ca3b-5d09-45d3-8956-608c32f7a974.m3u8#https://hello.ooo0ooo.top/live/4549226.m3u8
+多特蒙德vs奥格斯堡,https://www.rtmpcdn.com/live/migu1.m3u8#https://www.rtmpcdn.com/live/6babb478-7eec-455b-bfbf-59f06a14ffff.m3u8#https://hello.ooo0ooo.top/live/4566243.m3u8#https://www.rtmpcdn.com/live/34a116e3-7bff-4f99-9708-08e6b7f5b721.m3u8
+斯图加特vs柏林联合,https://www.rtmpcdn.com/live/cd9c5222-7a5b-4836-97dd-dc8e02121f36.m3u8#https://hello.ooo0ooo.top/live/4566246.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566246_gqzm.m3u8?auth_key=1797090128-0-0-75cb9f6d510d11211464f2f8492aa27c#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566246_gqzm.m3u8?auth_key=1797090954-0-0-b9810c9529dab65fe48b8f25dc16b653
+科隆vsRB莱比锡,https://hello.ooo0ooo.top/live/4566259.m3u8#https://www.rtmpcdn.com/live/877d3daf-aa0a-4002-88ad-9738c7b5edbb.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566259_gqzm.m3u8?auth_key=1797090007-0-0-eeb1e372d36f8118554943f5b41c73cd#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566259_gqzm.m3u8?auth_key=1797091034-0-0-715f01e83f6246a77da6d0db1e8a8d97
+帕德博恩vs埃弗斯堡,https://hello.ooo0ooo.top/live/4566262.m3u8#https://www.rtmpcdn.com/live/31e9baac-67f2-4553-8be8-e1a5564c2653.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566262_gqzm.m3u8?auth_key=1797090048-0-0-3ec9ad216f5c9fb6cb35761e9385f94e#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566262_gqzm.m3u8?auth_key=1797090884-0-0-567b79d0e761a1c2aef2054b5772f511
+富勒姆vs布伦特福德,https://www.rtmpcdn.com/live/migu2.m3u8#https://www.rtmpcdn.com/live/1016bd48-ba34-4024-bd26-ea1c1bb652e8.m3u8#https://hello.ooo0ooo.top/live/4558633.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558633_gqzm.m3u8?auth_key=1797091202-0-0-5af43068afcb6c8620c9455428c411fd
+伊普斯维奇vs纽卡斯尔,https://www.rtmpcdn.com/live/migu3.m3u8#https://www.rtmpcdn.com/live/9210b115-e5a7-4692-a318-369c766bf077.m3u8#https://hello.ooo0ooo.top/live/4558636.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558636_gqzm.m3u8?auth_key=1797091084-0-0-85c127cb28491c534c1a3e4309f3826a
+利物浦vs利兹联,https://www.rtmpcdn.com/live/cctv5.m3u8#https://www.rtmpcdn.com/live/migu4.m3u8#https://www.rtmpcdn.com/live/2237404b-c22e-48e2-a119-09ed61cf9a22.m3u8#https://www.rtmpcdn.com/live/c5831c67-609a-429d-b136-d59b036e6ef1.m3u8
+狼队vs米尔沃尔,https://hello.ooo0ooo.top/live/4563752.m3u8#https://www.rtmpcdn.com/live/6554e7ec-b08f-48e4-a567-c1c05cdff295.m3u8#https://www.rtmpcdn.com/live/7ddeacb6-0638-4a57-a792-1c8364b46501.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4563752_gqzm.m3u8?auth_key=1797092631-0-0-84707394a04d9eb4d8c593c0d102dc40
+布莱克本vs德比郡,https://hello.ooo0ooo.top/live/4563744.m3u8#https://www.rtmpcdn.com/live/a4964a37-73b5-45ae-8994-a5dd2b08024a.m3u8#https://rrty-sound.hunbiad.cn/rrty/sd-1-4563744_gqzm.m3u8?auth_key=1797092558-0-0-4f99ee070f5712e076f1ffcdde4178e8
+朴茨茅斯vs伯明翰,https://hello.ooo0ooo.top/live/4563746.m3u8#https://www.rtmpcdn.com/live/488b7e01-81ab-4045-92b9-d623df9dfd63.m3u8#https://rrty-sound.hunbiad.cn/rrty/sd-1-4563746_gqzm.m3u8?auth_key=1797091396-0-0-b1674f7f51dc48eb9621a703abc3c88e#https://rrty-sound.hunbiad.cn/rrty/sd-1-4563746_gqzm.m3u8?auth_key=1797091799-0-0-45f697fea0a1e6d2ac0b3b04adc6e1bd
+谢菲尔德vs伯恩利,https://hello.ooo0ooo.top/live/4563749.m3u8#https://www.rtmpcdn.com/live/d7a9f4fd-ee23-4e2c-9a1e-dc9adbb4daa7.m3u8#https://rrty-sound.hunbiad.cn/rrty/sd-1-4563749_gqzm.m3u8?auth_key=1797091989-0-0-cc488c756748a864b89384f1074e0862#https://rrty-sound.hunbiad.cn/rrty/sd-1-4563749_gqzm.m3u8?auth_key=1797092942-0-0-2f6da92f393517cb39fc2432796f7732
+西汉姆联vs布里斯托城,https://hello.ooo0ooo.top/live/4563751.m3u8#https://www.rtmpcdn.com/live/6dd2e684-f6ae-4dcd-a666-5e22225c2710.m3u8#https://rrty-sound.hunbiad.cn/rrty/sd-1-4563751_gqzm.m3u8?auth_key=1797092070-0-0-ba4a0b4b64d9f33579011fa007a5aea8#https://rrty-sound.hunbiad.cn/rrty/sd-1-4563751_gqzm.m3u8?auth_key=1797092722-0-0-25f501dc2ea04ba5573ebcaf358c1b1d
