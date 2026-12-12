@@ -1,2 +1,13 @@
 足球直播,#genre#
-墨尔本胜利vs纽卡斯尔喷气机,https://hello.ooo0ooo.top/live/4590384.m3u8
+山西竹叶青酒vs山东赤水河酒,https://hello.ooo0ooo.top/live/3958953.m3u8#https://www.rtmpcdn.com/live/0168b05a-9388-4ec5-9c0d-3e3478b505ae.m3u8#https://www.rtmpcdn.com/live/087ced9d-ab8c-4d24-b736-27ce9d6bdec2.m3u8
+合肥文旅vs上海浦发银行,https://hello.ooo0ooo.top/live/3958952.m3u8#https://www.rtmpcdn.com/live/5a5afbd1-8fe3-4c7e-95b8-66bcc77e1026.m3u8#https://www.rtmpcdn.com/live/034b40d3-5b87-43b0-8048-ec62b19d2da2.m3u8
+贵州三力vs广西金海,https://hello.ooo0ooo.top/live/3958954.m3u8#https://www.rtmpcdn.com/live/3891a032-0a02-4fec-9af3-c25610545f1b.m3u8#https://www.rtmpcdn.com/live/978f7b3c-2615-4509-a948-ae8f8dccecde.m3u8
+厦门银行vs北京首钢园,https://hello.ooo0ooo.top/live/3958955.m3u8#https://www.rtmpcdn.com/live/d0953a33-c008-4577-85c8-b9f24a870707.m3u8#https://www.rtmpcdn.com/live/64201f88-0b3c-480d-bab5-4297f83b410a.m3u8
+北京北汽vs福建厦门,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3958955_gqzm.m3u8?auth_key=1797079201-0-0-e40366fceda81a28ff8698211fa7eb0c#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3958955_gqzm.m3u8?auth_key=1797079948-0-0-9991efdb6cf4277e626c667e27a81092
+山东高速vs山西汾酒,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3958953_gqzm.m3u8?auth_key=1797079222-0-0-573582e67fafb3121cf0752185294e34#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3958953_gqzm.m3u8?auth_key=1797080169-0-0-880b340afd7adc172246a21880f39887
+上海久事vs合肥,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3958952_gqzm.m3u8?auth_key=1797078997-0-0-95295e98a844d55b9cd1bc24e8dacde7
+广西vs贵州恒丰,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3958954_gqzm.m3u8?auth_key=1797079251-0-0-50fed8bbe1d5721707c75b3852b08988#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3958954_gqzm.m3u8?auth_key=1797079968-0-0-2b39c447fa458b418cb94a746bfe177c
+北京北汽vs天津先行者,https://www.rtmpcdn.com/live/migu2.m3u8#https://www.rtmpcdn.com/live/72e0dd9b-7018-4897-9ea2-3db9829ce74b.m3u8#https://hello.ooo0ooo.top/live/3941157.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941157_gqzm.m3u8?auth_key=1797079182-0-0-4ddc74bcd85d1cc27222b13ee3f25bc8
+浙江稠州金租vs辽宁本钢,https://www.rtmpcdn.com/live/migu3.m3u8#https://www.rtmpcdn.com/live/c1227ac8-bbd3-4d07-9e66-55b06cd0231b.m3u8#https://hello.ooo0ooo.top/live/3941158.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941158_gqzm.m3u8?auth_key=1797079262-0-0-b748b3211f6f212b80caa15e028fdd77
+吉林九台vs福建晋江,https://www.rtmpcdn.com/live/migu1.m3u8#https://www.rtmpcdn.com/live/839e972f-251d-4b50-b3cb-8a44f0376b53.m3u8#https://hello.ooo0ooo.top/live/3941156.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941156_gqzm.m3u8?auth_key=1797079323-0-0-0532826da55701905f566327981b5ec7
+永州队vs福州队,https://hello.ooo0ooo.top/live/4676788.m3u8
