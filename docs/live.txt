@@ -256,17 +256,9 @@ Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 足球直播,#genre#
-多特蒙德vs奥格斯堡,https://www.rtmpcdn.com/live/6babb478-7eec-455b-bfbf-59f06a14ffff.m3u8#https://hello.ooo0ooo.top/live/4566243.m3u8#https://www.rtmpcdn.com/live/748f2b59-9b2f-4736-b4c5-ff383edc5345.m3u8#https://hdl4.hzzdkj.cn/live/88829205.m3u8
-斯图加特vs柏林联合,https://hello.ooo0ooo.top/live/4566246.m3u8
-科隆vsRB莱比锡,https://hello.ooo0ooo.top/live/4566259.m3u8
-帕德博恩vs埃弗斯堡,https://hello.ooo0ooo.top/live/4566262.m3u8#https://www.rtmpcdn.com/live/31e9baac-67f2-4553-8be8-e1a5564c2653.m3u8
-富勒姆vs布伦特福德,https://www.rtmpcdn.com/live/1016bd48-ba34-4024-bd26-ea1c1bb652e8.m3u8#https://hello.ooo0ooo.top/live/4558633.m3u8
-伊普斯维奇vs纽卡斯尔,https://www.rtmpcdn.com/live/9210b115-e5a7-4692-a318-369c766bf077.m3u8#https://hello.ooo0ooo.top/live/4558636.m3u8
-利物浦vs利兹联,https://www.rtmpcdn.com/live/cctv5.m3u8#https://www.rtmpcdn.com/live/migu4.m3u8#https://www.rtmpcdn.com/live/2237404b-c22e-48e2-a119-09ed61cf9a22.m3u8#https://www.rtmpcdn.com/live/c5831c67-609a-429d-b136-d59b036e6ef1.m3u8
-狼队vs米尔沃尔,https://hello.ooo0ooo.top/live/4563752.m3u8#https://www.rtmpcdn.com/live/7ddeacb6-0638-4a57-a792-1c8364b46501.m3u8
-布莱克本vs德比郡,https://hello.ooo0ooo.top/live/4563744.m3u8#https://www.rtmpcdn.com/live/a4964a37-73b5-45ae-8994-a5dd2b08024a.m3u8
-朴茨茅斯vs伯明翰,https://hello.ooo0ooo.top/live/4563746.m3u8#https://www.rtmpcdn.com/live/488b7e01-81ab-4045-92b9-d623df9dfd63.m3u8
-谢菲尔德vs伯恩利,https://hello.ooo0ooo.top/live/4563749.m3u8#https://www.rtmpcdn.com/live/415c6092-166a-4c99-95ee-00ec4f59e7a1.m3u8
-西汉姆联vs布里斯托城,https://hello.ooo0ooo.top/live/4563751.m3u8#https://www.rtmpcdn.com/live/6dd2e684-f6ae-4dcd-a666-5e22225c2710.m3u8
-卡迪夫城vs南安普顿,https://hello.ooo0ooo.top/live/4563754.m3u8#https://www.rtmpcdn.com/live/69ea8c73-ddd7-43e5-a2fe-73bdaa3a5608.m3u8
-查尔顿vs斯旺西,https://hello.ooo0ooo.top/live/4563755.m3u8#https://www.rtmpcdn.com/live/dd5acfff-9432-4217-9961-a866f011485a.m3u8
+京都不死鸟vs千叶市原,https://www.rtmpcdn.com/live/a4f31215-fe8b-4b96-ab9c-0c6155ef5c9e.m3u8#https://hello.ooo0ooo.top/live/4555289.m3u8
+冈山绿雉vs柏太阳神,https://www.rtmpcdn.com/live/123c6842-065d-42b3-bb7f-bcaabe202c4d.m3u8#https://hello.ooo0ooo.top/live/4555312.m3u8
+广岛三箭vs鹿岛鹿角,https://www.rtmpcdn.com/live/93c99869-f311-4446-af20-1256283df6c7.m3u8#https://hello.ooo0ooo.top/live/4555315.m3u8
+名古屋鲸vs水户蜀葵,https://www.rtmpcdn.com/live/8aa993b5-7e19-43cd-9e44-b39e5540ff8e.m3u8#https://hello.ooo0ooo.top/live/4555304.m3u8
+浦和红钻vs川崎前锋,https://www.rtmpcdn.com/live/4d6f318d-40a6-4130-8411-5c34af00f798.m3u8#https://www.rtmpcdn.com/live/454dc591-9a42-49f1-9872-787927be8ea6.m3u8#https://hello.ooo0ooo.top/live/4555316.m3u8
+福冈黄蜂vs东京FC,https://www.rtmpcdn.com/live/2a98c946-57ec-4b6f-a541-af29f164f7a9.m3u8#https://www.rtmpcdn.com/live/f8b4f962-1cba-4d92-82bc-c5295fbd5efe.m3u8#https://hello.ooo0ooo.top/live/4555347.m3u8
