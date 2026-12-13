@@ -256,9 +256,4 @@ Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 足球直播,#genre#
-京都不死鸟vs千叶市原,https://www.rtmpcdn.com/live/a4f31215-fe8b-4b96-ab9c-0c6155ef5c9e.m3u8#https://hello.ooo0ooo.top/live/4555289.m3u8
-冈山绿雉vs柏太阳神,https://www.rtmpcdn.com/live/123c6842-065d-42b3-bb7f-bcaabe202c4d.m3u8#https://hello.ooo0ooo.top/live/4555312.m3u8
-广岛三箭vs鹿岛鹿角,https://www.rtmpcdn.com/live/93c99869-f311-4446-af20-1256283df6c7.m3u8#https://hello.ooo0ooo.top/live/4555315.m3u8
-名古屋鲸vs水户蜀葵,https://www.rtmpcdn.com/live/8aa993b5-7e19-43cd-9e44-b39e5540ff8e.m3u8#https://hello.ooo0ooo.top/live/4555304.m3u8
-浦和红钻vs川崎前锋,https://www.rtmpcdn.com/live/4d6f318d-40a6-4130-8411-5c34af00f798.m3u8#https://www.rtmpcdn.com/live/454dc591-9a42-49f1-9872-787927be8ea6.m3u8#https://hello.ooo0ooo.top/live/4555316.m3u8
-福冈黄蜂vs东京FC,https://www.rtmpcdn.com/live/2a98c946-57ec-4b6f-a541-af29f164f7a9.m3u8#https://www.rtmpcdn.com/live/f8b4f962-1cba-4d92-82bc-c5295fbd5efe.m3u8#https://hello.ooo0ooo.top/live/4555347.m3u8
+西悉尼流浪者vs惠灵顿凤凰,https://hello.ooo0ooo.top/live/4590379.m3u8#https://www.rtmpcdn.com/live/613e05b1-efda-4ead-b015-f7f3024221c1.m3u8
