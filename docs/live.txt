@@ -255,5 +255,3 @@ Xinjiang TV 5,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playl
 Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
-足球直播,#genre#
-西悉尼流浪者vs惠灵顿凤凰,https://hello.ooo0ooo.top/live/4590379.m3u8#https://www.rtmpcdn.com/live/613e05b1-efda-4ead-b015-f7f3024221c1.m3u8
