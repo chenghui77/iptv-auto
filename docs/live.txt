@@ -259,4 +259,13 @@ Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u
 Yichang Sanxia General Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 足球直播,#genre#
-悉尼FCvs珀斯光荣,https://hello.ooo0ooo.top/live/4590392.m3u8#https://www.rtmpcdn.com/live/74f4a9aa-558b-40d1-b670-f4b98ec83c43.m3u8
+厦门银行vs广西金海,https://hello.ooo0ooo.top/live/3958972.m3u8#https://www.rtmpcdn.com/live/db71e493-76c9-497d-b86e-94297fe206cc.m3u8
+武汉盛帆黄鹤vs山东赤水河酒,https://www.rtmpcdn.com/live/a7eea18a-f2ec-4f46-a5f7-42ead8075df5.m3u8
+上海浦发银行vs四川远达美乐,https://hello.ooo0ooo.top/live/3958974.m3u8#https://www.rtmpcdn.com/live/6b734bb4-3469-41d7-930c-9d2fa69c4cc3.m3u8
+四川丰谷vs上海久事,https://rrty-sound.hunbiad.cn/rrty/sd-2-3958974_gqzm.m3u8?auth_key=1797596394-0-0-da747afbad3e8ac4b7b02bce0822f4c8
+山西汾酒vs吉林九台,https://hello.ooo0ooo.top/live/3941183.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941183_gqzm.m3u8?auth_key=1797596674-0-0-96f59d8b6f16052026ffd87ed841a426
+天津先行者vs北京北汽,https://hello.ooo0ooo.top/live/3941184.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941184_gqzm.m3u8?auth_key=1797596674-0-0-fc591602c076102163d9148a4af2d8a2
+江苏肯帝亚vs辽宁本钢,https://hello.ooo0ooo.top/live/3941183.m3u8#https://hello.ooo0ooo.top/live/3941179.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941179_gqzm.m3u8?auth_key=1797596695-0-0-7e66a3d899496eea6e44dd0f2e180118
+南京头排苏酒vs上海久事,https://hello.ooo0ooo.top/live/3941182.m3u8
+山东高速vs广州,https://hello.ooo0ooo.top/live/3941181.m3u8
+青岛国信vs深圳,https://hello.ooo0ooo.top/live/3941180.m3u8
