@@ -258,18 +258,3 @@ Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 Yichang Sanxia General Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
-足球直播,#genre#
-国际米兰vs都灵,https://hello.ooo0ooo.top/live/4549193.m3u8
-洛里昂vs里尔,https://hello.ooo0ooo.top/live/4550963.m3u8
-阿森纳vs伯恩茅斯,https://hello.ooo0ooo.top/live/4558625.m3u8#https://hdl4.hzzdkj.cn/live/65710713.m3u8
-布莱顿vs埃弗顿,https://hello.ooo0ooo.top/live/4558627.m3u8
-桑德兰vs诺丁汉森林,https://hello.ooo0ooo.top/live/4558642.m3u8
-伯明翰vs利物浦,https://hello.ooo0ooo.top/live/4603752.m3u8
-西汉姆联vs阿斯顿维拉,https://hello.ooo0ooo.top/live/4603756.m3u8
-林肯城vs诺维奇,https://hello.ooo0ooo.top/live/4563745.m3u8
-美因茨vs弗赖堡,https://hello.ooo0ooo.top/live/4566252.m3u8#https://www.rtmpcdn.com/live/6a1a5195-b4b2-40b5-b16a-73f61345e544.m3u8
-拉科鲁尼亚vs毕尔巴鄂竞技,https://www.rtmpcdn.com/live/migu5.m3u8#https://www.rtmpcdn.com/live/59cb1172-03b7-4c0a-8196-9ac1634844b5.m3u8#https://hello.ooo0ooo.top/live/4565665.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565665_gqzm.m3u8?auth_key=1797179864-0-0-e0cda8e5118d9c999d7322d059bc5eae
-西班牙U17vs意大利U17,https://www.rtmpcdn.com/live/cctv5.m3u8#https://www.rtmpcdn.com/live/3b5fcb0a-364c-4de9-8e7f-7d70867905fc.m3u8#https://www.rtmpcdn.com/live/fcd9a556-a9b5-4e8b-ae80-c0ce61e6baa9.m3u8#https://hello.ooo0ooo.top/live/4678556.m3u8
-雷恩vs摩纳哥,https://hello.ooo0ooo.top/live/4550966.m3u8#https://www.rtmpcdn.com/live/831c1f9e-aae0-4865-be54-135c48342495.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550966_gqzm.m3u8?auth_key=1797182693-0-0-9f5fdb8e0a6f538fd272f6d4db562175
-霍芬海姆vs拜仁,https://www.rtmpcdn.com/live/migu2.m3u8#https://www.rtmpcdn.com/live/fd541610-c7a3-4b3f-acfb-3a4233b34ae5.m3u8#https://www.rtmpcdn.com/live/3049cff4-930e-49c1-b889-30822e7cb18f.m3u8#https://hello.ooo0ooo.top/live/4566274.m3u8
-考文垂vs阿斯顿维拉,https://www.rtmpcdn.com/live/migu1.m3u8#https://www.rtmpcdn.com/live/cc330946-8fd8-4356-919b-cf4269ecd620.m3u8#https://www.rtmpcdn.com/live/4feea8f8-4c87-41d4-bc58-77cbd1aadfc9.m3u8
