@@ -258,12 +258,8 @@ Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 足球直播,#genre#
-名古屋鲸vs广岛三箭,https://hello.ooo0ooo.top/live/4555287.m3u8
-水户蜀葵vs东京FC,https://hello.ooo0ooo.top/live/4555308.m3u8
-长崎航海vs浦和红钻,https://www.rtmpcdn.com/live/2aaa6f25-877a-4d68-848c-cda336b86c31.m3u8#https://hello.ooo0ooo.top/live/4555295.m3u8#https://hello.ooo0ooo.top/play/4555295.m3u8
-福冈黄蜂vs清水心跳,https://www.rtmpcdn.com/live/7b5151cc-53ba-449f-b11c-46ff03443d93.m3u8#https://hello.ooo0ooo.top/live/4555296.m3u8#https://hello.ooo0ooo.top/play/4555296.m3u8
-神户胜利船vs横滨水手,https://hello.ooo0ooo.top/live/4555325.m3u8#https://www.rtmpcdn.com/live/47467e60-6bf7-4831-ab4d-e5b7cf980182.m3u8#https://hello.ooo0ooo.top/play/4555325.m3u8
-鹿岛鹿角vs东京绿茵,https://hello.ooo0ooo.top/live/4555342.m3u8#https://www.rtmpcdn.com/live/9abbea00-2104-45da-8f10-9ffabdd0613c.m3u8#https://hello.ooo0ooo.top/play/4555342.m3u8
-布里斯班狮吼vs西悉尼流浪者,https://rrty-sound.hunbiad.cn/rrty/sd-1-4590398_gqzm.m3u8?auth_key=1797664954-0-0-b3a7654175135312f13e6f4b116b6461#https://www.rtmpcdn.com/live/de0ab274-8e67-4906-8070-dda0302849e2.m3u8#https://hello.ooo0ooo.top/live/4590398.m3u8#https://hello.ooo0ooo.top/play/4590398.m3u8
+神户胜利船vs横滨水手,https://hello.ooo0ooo.top/live/4555325.m3u8#https://www.rtmpcdn.com/live/47467e60-6bf7-4831-ab4d-e5b7cf980182.m3u8
+鹿岛鹿角vs东京绿茵,https://hello.ooo0ooo.top/live/4555342.m3u8#https://www.rtmpcdn.com/live/9abbea00-2104-45da-8f10-9ffabdd0613c.m3u8
+布里斯班狮吼vs西悉尼流浪者,https://www.rtmpcdn.com/live/de0ab274-8e67-4906-8070-dda0302849e2.m3u8#https://hello.ooo0ooo.top/live/4590398.m3u8
 大阪钢巴vs町田泽维亚,https://hello.ooo0ooo.top/live/4555292.m3u8#https://www.rtmpcdn.com/live/f2e080e4-5b00-4448-95e5-24286b6f94ff.m3u8#https://hello.ooo0ooo.top/play/4555292.m3u8
 川崎前锋vs柏太阳神,https://hello.ooo0ooo.top/live/4555294.m3u8#https://www.rtmpcdn.com/live/ce222fe2-74f4-4fbb-8d96-2c9f030ebf41.m3u8#https://hello.ooo0ooo.top/play/4555294.m3u8
