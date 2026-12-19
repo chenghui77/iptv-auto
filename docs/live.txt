@@ -258,4 +258,12 @@ Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 足球直播,#genre#
-墨尔本城vs墨尔本胜利,https://hello.ooo0ooo.top/live/4590434.m3u8
+豫光金铅vs石家庄英励,https://hello.ooo0ooo.top/live/3958975.m3u8#https://www.rtmpcdn.com/live/3970e6f1-1b09-44ef-8a4e-d012f7e8734f.m3u8
+江苏南钢vs山西竹叶青酒,https://hello.ooo0ooo.top/live/3958976.m3u8#https://www.rtmpcdn.com/live/7b4fc409-0fea-4a35-af93-29434d114a95.m3u8#https://hello.ooo0ooo.top/play/3958976.m3u8
+大连文体旅vs新疆天山,https://hello.ooo0ooo.top/live/3958977.m3u8#https://www.rtmpcdn.com/live/c588f80a-15dc-43fe-b1e1-9554e32da07e.m3u8#https://hello.ooo0ooo.top/play/3958977.m3u8
+合肥文旅vs广东奥普特,https://hello.ooo0ooo.top/live/3958978.m3u8#https://www.rtmpcdn.com/live/173d593b-b621-487b-b4d3-5d5e17415f5b.m3u8#https://hello.ooo0ooo.top/play/3958978.m3u8
+山西汾酒vs江苏肯帝亚,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3958976_gqzm.m3u8?auth_key=1797683103-0-0-fa0ded79335c422d6fe88578c0fa6a30
+石家庄vs河南队,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3958975_gqzm.m3u8?auth_key=1797683098-0-0-59a3131dfa8132916016f78b02b3fdf3
+广东东阳光vs北京控股,https://www.rtmpcdn.com/live/bd7ea745-5101-4a3b-ae0d-072fdc4e4ffa.m3u8#https://hello.ooo0ooo.top/live/3941187.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941187_gqzm.m3u8?auth_key=1797683058-0-0-5ea7c07ab8426c0c6347dde90ce2a557
+浙江方兴渡vs四川丰谷,https://www.rtmpcdn.com/live/ed5784c2-1307-451f-9087-a78bfedb70aa.m3u8#https://hello.ooo0ooo.top/live/3941188.m3u8
+福建晋江vs浙江稠州金租,https://www.rtmpcdn.com/live/46b53db2-8928-4273-9aa9-6f4ffe7bf37b.m3u8#https://hello.ooo0ooo.top/live/3941186.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941186_gqzm.m3u8?auth_key=1797683058-0-0-1cb9131b0c6e37a5c19c128ba6029ea6
