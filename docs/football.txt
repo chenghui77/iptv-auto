@@ -1,6 +1,4 @@
 足球直播,#genre#
-神户胜利船vs横滨水手,https://hello.ooo0ooo.top/live/4555325.m3u8#https://www.rtmpcdn.com/live/47467e60-6bf7-4831-ab4d-e5b7cf980182.m3u8
-鹿岛鹿角vs东京绿茵,https://hello.ooo0ooo.top/live/4555342.m3u8#https://www.rtmpcdn.com/live/9abbea00-2104-45da-8f10-9ffabdd0613c.m3u8
-布里斯班狮吼vs西悉尼流浪者,https://www.rtmpcdn.com/live/de0ab274-8e67-4906-8070-dda0302849e2.m3u8#https://hello.ooo0ooo.top/live/4590398.m3u8
-大阪钢巴vs町田泽维亚,https://hello.ooo0ooo.top/live/4555292.m3u8#https://www.rtmpcdn.com/live/f2e080e4-5b00-4448-95e5-24286b6f94ff.m3u8#https://hello.ooo0ooo.top/play/4555292.m3u8
-川崎前锋vs柏太阳神,https://hello.ooo0ooo.top/live/4555294.m3u8#https://www.rtmpcdn.com/live/ce222fe2-74f4-4fbb-8d96-2c9f030ebf41.m3u8#https://hello.ooo0ooo.top/play/4555294.m3u8
+大阪钢巴vs町田泽维亚,https://hello.ooo0ooo.top/live/4555292.m3u8#https://www.rtmpcdn.com/live/f2e080e4-5b00-4448-95e5-24286b6f94ff.m3u8
+川崎前锋vs柏太阳神,https://hello.ooo0ooo.top/live/4555294.m3u8#https://www.rtmpcdn.com/live/ce222fe2-74f4-4fbb-8d96-2c9f030ebf41.m3u8
+墨尔本城vs墨尔本胜利,https://hello.ooo0ooo.top/live/4590434.m3u8#https://www.rtmpcdn.com/live/fa1407c0-e4cc-4bfd-bb62-f62717138e9b.m3u8#https://www.rtmpcdn.com/live/6719aa67-d12d-4375-ace9-f7501271321a.m3u8
