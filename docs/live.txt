@@ -264,7 +264,4 @@ Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 足球直播,#genre#
-天籁枚方vs润梅尔青森,https://hello.ooo0ooo.top/live/4625024.m3u8
-冲绳SVvs新宿创造,https://hello.ooo0ooo.top/live/4625025.m3u8
-本田制锁vs浦安矛船,https://hello.ooo0ooo.top/live/4625026.m3u8
-沼津青蓝vs岩手盛冈仙鹤,https://www.rtmpcdn.com/live/d6d8f44b-686a-4ba2-9fc9-153eb2c691e1.m3u8#https://www.rtmpcdn.com/live/6bbf5a74-acd7-4e86-8aa7-bd39ca377270.m3u8#https://hello.ooo0ooo.top/live/4625027.m3u8#https://hello.ooo0ooo.top/play/4625027.m3u8
+沼津青蓝vs岩手盛冈仙鹤,https://hello.ooo0ooo.top/live/4625027.m3u8
