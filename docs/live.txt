@@ -264,4 +264,4 @@ Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 足球直播,#genre#
-阿德莱德联vs纽卡斯尔喷气机,https://hello.ooo0ooo.top/live/4590448.m3u8#https://www.rtmpcdn.com/live/15087ed7-4cf3-464f-b59f-39404a4e80d6.m3u8#https://www.rtmpcdn.com/live/071efd15-a7f6-4b41-80f5-671eacb5271b.m3u8
+阿德莱德联vs纽卡斯尔喷气机,https://hello.ooo0ooo.top/live/4590448.m3u8
