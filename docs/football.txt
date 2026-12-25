@@ -1,11 +1,3 @@
 足球直播,#genre#
-山东赤水河酒vs合肥文旅,https://hello.ooo0ooo.top/live/3958996.m3u8
-上海浦发银行vs新疆天山,https://hello.ooo0ooo.top/live/3958997.m3u8
-贵州三力vs福建金篮,https://hello.ooo0ooo.top/live/3958998.m3u8
-北京首钢园vs陕西榆林天泽,https://hello.ooo0ooo.top/live/3958999.m3u8
-上海久事vs山东高速,https://hello.ooo0ooo.top/live/3941212.m3u8
-宁波町渥vs江苏肯帝亚,https://www.rtmpcdn.com/live/76e45c71-2b97-4401-9931-80bc8aaed858.m3u8#https://hello.ooo0ooo.top/live/3941211.m3u8#https://www.rtmpcdn.com/live/2e5ef77b-dec8-425f-bbaf-a22ef1f74d04.m3u8#https://hello.ooo0ooo.top/play/3941211.m3u8
-四川丰谷vs广州,https://hello.ooo0ooo.top/live/3941214.m3u8
-深圳vs浙江方兴渡,https://hello.ooo0ooo.top/live/3941213.m3u8
-南京头排苏酒vs浙江稠州金租,https://hello.ooo0ooo.top/live/3941210.m3u8
-辽宁本钢vs天津先行者,https://www.rtmpcdn.com/live/cdcd724b-a58f-4b3d-aab7-0aff74b479ef.m3u8#https://hello.ooo0ooo.top/live/3941209.m3u8#https://www.rtmpcdn.com/live/e8b13f7e-a274-4dbb-b847-6afac9104e5a.m3u8#https://hello.ooo0ooo.top/play/3941209.m3u8
+辽宁本钢vs天津先行者,https://hello.ooo0ooo.top/live/3941209.m3u8
+新疆伊力特vs福建晋江,https://hello.ooo0ooo.top/live/3941215.m3u8
