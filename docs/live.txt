@@ -229,6 +229,3 @@ Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 Yichang Sanxia General Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
-足球直播,#genre#
-辽宁本钢vs天津先行者,https://hello.ooo0ooo.top/live/3941209.m3u8
-新疆伊力特vs福建晋江,https://hello.ooo0ooo.top/live/3941215.m3u8
