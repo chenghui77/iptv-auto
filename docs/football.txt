@@ -1,6 +1,0 @@
-足球直播,#genre#
-弗赖堡vs斯图加特,https://www.rtmpcdn.com/live/6800dc06-2aed-4462-a097-21cce75c7f48.m3u8#https://hello.ooo0ooo.top/live/4566294.m3u8#https://www.rtmpcdn.com/live/f8965b92-3910-4cc1-bd2c-1e93efd38653.m3u8
-曼联vs热刺,https://hello.ooo0ooo.top/live/4603759.m3u8
-塞尔塔vs马竞,https://www.rtmpcdn.com/live/44b36b3d-2248-4ed3-9106-7197be706d2b.m3u8#https://hello.ooo0ooo.top/live/4565675.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565675_gqzm.m3u8?auth_key=1797784619-0-0-29346c403cb4f072ed27618fc629e1a1#https://www.rtmpcdn.com/live/31ea62f1-7466-4e84-a6a1-fa1b67d1c176.m3u8
-柏林联合vs霍芬海姆,https://www.rtmpcdn.com/live/da39700f-396c-450d-ae08-34c3d1d21292.m3u8#https://hello.ooo0ooo.top/live/4566300.m3u8#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566300_gqzm.m3u8?auth_key=1797787500-0-0-62ab35361b0295ba4cc5d1b68d731e6d#https://hello.ooo0ooo.top/play/4566300.m3u8
-阿森纳vs曼联,https://www.rtmpcdn.com/live/migu1.m3u8#https://www.rtmpcdn.com/live/48f8f933-8fcd-4f66-9965-bc11a37eb1ba.m3u8#https://www.rtmpcdn.com/live/f1d9b28d-92d0-4c27-8b39-f77caeeb08ac.m3u8#https://hello.ooo0ooo.top/live/4558657.m3u8
