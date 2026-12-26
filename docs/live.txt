@@ -260,4 +260,4 @@ Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u
 Yichang Sanxia General Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 足球直播,#genre#
-西悉尼流浪者vs纽卡斯尔喷气机,https://pullal-ibo.njyg56.com/live/sd-6MwarNNHHY8iqgj4Tx.m3u8?auth_key=1798620329-0-0-a5c4f58f50262609870e3d588ca2dd5b#https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590410_gqzm.m3u8?auth_key=1798281500-0-0-6521aa747eaaeaf9a4032b52cb22b092&token=565680e5c1abab81&device=4&platform=rrty
+西悉尼流浪者vs纽卡斯尔喷气机,https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590410_gqzm.m3u8?auth_key=1798281500-0-0-6521aa747eaaeaf9a4032b52cb22b092&token=565680e5c1abab81&device=4&platform=rrty
