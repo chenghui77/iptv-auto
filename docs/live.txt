@@ -259,5 +259,3 @@ Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 Yichang Sanxia General Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
-足球直播,#genre#
-勇士vs掘金,https://pullal-ibo.njyg56.com/live/sd-6wXrYAxQK46HEGJhie.m3u8?auth_key=1798600929-0-0-e16937bfd6c3b7e8b27c8dfe9a32586c#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931242_gqzm.m3u8?auth_key=1798264529-0-0-d6c7da303624f68d31df36f2c7115baf&token=d598367f90461546&device=4&platform=rrty#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931242_gqzm.m3u8?auth_key=1798265500-0-0-b23c9364a0fe90ceaa7210f8134a1df9&token=33fba45ca863cebe&device=4&platform=rrty#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931242_gqzm.m3u8?auth_key=1798266449-0-0-25d930121cbf48e69c6506ccfacf6e11&token=4dec8f749acaa9a3&device=4&platform=rrty
