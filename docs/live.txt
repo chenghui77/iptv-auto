@@ -264,3 +264,5 @@ Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 Yichang Sanxia General Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+足球直播,#genre#
+墨尔本城vs奥克兰FC,https://rrty-sound.hunbiad.cn/rrty/sd-1-4590370_gqzm.m3u8?auth_key=1798358286-0-0-c4ea47175c9545d9541bd436a1d7b7c2&token=fcb7139c6ec3c201&device=4&platform=rrty#https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590370_gqzm.m3u8?auth_key=1798358777-0-0-3c08a57884bb2e4f7789a9ccbbe7415d&token=adb355b4254cdc0a&device=4&platform=rrty#https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590370_gqzm.m3u8?auth_key=1798359776-0-0-08dd12e5890d025e152a67d9d9ecd3ae#https://pullal-ibo.njyg56.com/live/sd-6MwarNMY8cb8aRUBSW.m3u8?auth_key=1798700583-0-0-8a3b85d722dca6fac48ad816db0cc83e
