@@ -265,4 +265,4 @@ Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u
 Yichang Sanxia General Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 足球直播,#genre#
-墨尔本城vs奥克兰FC,https://pullal-ibo.njyg56.com/live/sd-6MwarNMY8cb8aRUBSW.m3u8?auth_key=1798700583-0-0-8a3b85d722dca6fac48ad816db0cc83e#https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4590370_gqzm.m3u8?auth_key=1798362279-0-0-5a3c7f732a060163b7951d44f025dce5&token=a3f70e829c07f016&device=4&platform=rrty
+阿德莱德联vs中央海岸水手,https://rrty-sound.hunbiad.cn/rrty/sd-1-4590478_gqzm.m3u8?auth_key=1798365543-0-0-1ccbed51ee6f9e644bc164f74cef298f&token=aeb5393592a87420&device=4&platform=rrty
