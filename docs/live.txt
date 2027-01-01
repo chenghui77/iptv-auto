@@ -247,4 +247,4 @@ Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 足球直播,#genre#
-考文垂vs切尔西,https://pullal-ibo.njyg56.com/live/sd-6MwdqQiGdquW9XFHti.m3u8?auth_key=1798725152-0-0-eb7100f9d982c1b9fd5252c841d47fc1#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798387087-0-0-3476b4297234684ca4ca0b43a0a2a90a&token=628c4ff2106eb02b&device=4&platform=rrty#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798388703-0-0-fc9606505e969f0a57a10d2f96c26931&token=53e0ef07b5f534e3&device=4&platform=rrty
+奥克兰FCvs阿德莱德联,https://pulltx-new.bldoll.com/live/sd-6MwarNNHHejAT8Cove.m3u8?txSecret=8f6302fb5c53a524c882eb28f494ae82&txTime=6B3C6B26
