@@ -246,3 +246,5 @@ Xinjiang TV 8,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txi
 Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
+足球直播,#genre#
+西悉尼流浪者vs麦克阿瑟FC,https://pulltx-new.bldoll.com/live/sd-6MwarNNHHj88C5reES.m3u8?txSecret=9b6c1428c509da7565168dfb508c3428&txTime=6B3CA369
