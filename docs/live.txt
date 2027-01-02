@@ -254,3 +254,10 @@ Xinjiang TV 8,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txi
 Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
+足球直播,#genre#
+卡利亚里vs热那亚,https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549214_gqzm.m3u8?auth_key=1798892378-0-0-2ccf3eb859c8b7a280dc15f362e7e18a#https://pulltx-new.bldoll.com/live/sd-6Mwe5jbE3EYa7fxd8i.m3u8?txSecret=a8415decbf82c0fc10583fab914a4930&txTime=6B3E23A4
+武汉vs大连英博,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3959041_gqzm.m3u8?auth_key=1798892713-0-0-60aaf5d8dcc950c54132a5a04f356088
+广东东阳光vs北京控股,https://pulltx-new.bldoll.com/live/sd-6wXsHKX3ankarC39DG.m3u8?txSecret=7b4142c15947da6a6d2a6b12232b7311&txTime=6B3E24D1
+福建晋江vs辽宁本钢,https://pulltx-new.bldoll.com/live/sd-6wXsHKX3agA9EkZPka.m3u8?txSecret=04dbbe44268c07c3b500e3db9af81e9a&txTime=6B3E24D1
+浙江稠州金租vs深圳,https://pulltx-new.bldoll.com/live/sd-6wXsHKX3aFyrfUUK4i.m3u8?txSecret=c6cea1b970b8a91f5013e65e615d75f9&txTime=6B3E24D1
+吉林九台vs南京头排苏酒,https://pulltx-new.bldoll.com/live/sd-6wXsHKX3akZ6yiDE4N.m3u8?txSecret=1e9bc025518ce149b40a1f0f06af216b&txTime=6B3E24D1#https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3941247_gqzm.m3u8?auth_key=1798892673-0-0-f1e96c82c844eb522593dc059ecee50e
