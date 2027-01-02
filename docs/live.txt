@@ -254,5 +254,3 @@ Xinjiang TV 8,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txi
 Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
-足球直播,#genre#
-惠灵顿凤凰vs纽卡斯尔喷气机,https://pulltx-new.bldoll.com/live/sd-6MwarNNHcygEKoYC9t.m3u8?txSecret=64ac0fa8cd0a35470d973b7ae7a3aae8&txTime=6B3DBC43
