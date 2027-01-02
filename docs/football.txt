@@ -1,9 +1,6 @@
 足球直播,#genre#
-卡利亚里vs热那亚,https://pulltx-new.bldoll.com/live/sd-6Mwe5jbE3EYa7fxd8i.m3u8?txSecret=a8415decbf82c0fc10583fab914a4930&txTime=6B3E23A4
-广东东阳光vs北京控股,https://pulltx-new.bldoll.com/live/sd-6wXsHKX3ankarC39DG.m3u8?txSecret=7b4142c15947da6a6d2a6b12232b7311&txTime=6B3E24D1
 福建晋江vs辽宁本钢,https://pulltx-new.bldoll.com/live/sd-6wXsHKX3agA9EkZPka.m3u8?txSecret=04dbbe44268c07c3b500e3db9af81e9a&txTime=6B3E24D1
-浙江稠州金租vs深圳,https://pulltx-new.bldoll.com/live/sd-6wXsHKX3aFyrfUUK4i.m3u8?txSecret=c6cea1b970b8a91f5013e65e615d75f9&txTime=6B3E24D1
-吉林九台vs南京头排苏酒,https://pulltx-new.bldoll.com/live/sd-6wXsHKX3akZ6yiDE4N.m3u8?txSecret=1e9bc025518ce149b40a1f0f06af216b&txTime=6B3E24D1
-山东高速vs新疆伊力特,https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3959040_gqzm.m3u8?auth_key=1798896094-0-0-c4919dc7be07dee450fb3c29b69aad99
-布莱顿vs曼联,https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798895993-0-0-9555dd8b59d195a8a81c0b2576614ee0#https://pulltx-new.bldoll.com/live/sd-6MwdqQj27e2PqhvZJe.m3u8?txSecret=47b651891733b8f00f1c8ef7e893b714&txTime=6B3E31FB#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798896954-0-0-ccf26dda555ebcf7921ac79c21fc9d24#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798897894-0-0-3c364010c9fcb6d5fcfc8d0c9474c8f2
-巴列卡诺vs马竞,https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798897774-0-0-6b850b212955357cfb2cc62634db2a6d#https://pulltx-new.bldoll.com/live/sd-6MweaGywL8VeZBvQq4.m3u8?txSecret=0aec70849025f12b3baeccf972320b84&txTime=6B3E390D#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798898734-0-0-7cece9406a1b2558065199ed8d030d67
+布莱顿vs曼联,https://pulltx-new.bldoll.com/live/sd-6MwdqQj27e2PqhvZJe.m3u8?txSecret=47b651891733b8f00f1c8ef7e893b714&txTime=6B3E31FB
+巴列卡诺vs马竞,https://pulltx-new.bldoll.com/live/sd-6MweaGywL8VeZBvQq4.m3u8?txSecret=0aec70849025f12b3baeccf972320b84&txTime=6B3E390D#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798898734-0-0-7cece9406a1b2558065199ed8d030d67#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798899695-0-0-68413b01a430421889023423f6a44861
+都灵vs威尼斯,https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549186_gqzm.m3u8?auth_key=1798901375-0-0-531fb75c907d7a89542332d378f6cad5#https://pulltx-new.bldoll.com/live/sd-6Mwe5jaU3t2sZGtY5U.m3u8?txSecret=49971c380a947ce4076f041653622003&txTime=6B3E477D
+佛罗伦萨vs拉齐奥,https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549196_gqzm.m3u8?auth_key=1798901676-0-0-33325342f83ba424f8e168be882c435c#https://pulltx-new.bldoll.com/live/sd-6Mwe5jaTtBMrkTPvox.m3u8?txSecret=78edf074d33df9836eb9bacd71300342&txTime=6B3E477D
