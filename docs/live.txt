@@ -254,3 +254,6 @@ Xinjiang TV 8,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txi
 Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
+足球直播,#genre#
+台中蓝鲸 女vs台北熊赞 女,https://pulltx-new.bldoll.com/live/sd-6MxgLJTUUfvnfvggbp.m3u8?txSecret=fcd962d0b3508ebc5af91fa355a051e2&txTime=6B3DEFDC
+悉尼FCvs布里斯班狮吼,https://pulltx-new.bldoll.com/live/hd-en-6MwarNNH7qTi2sETCS.m3u8?txSecret=92edfc27a44417f913e04812d8fa87ad&txTime=6B3DFD37
